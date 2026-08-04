@@ -1,0 +1,51 @@
+# VibeCoder Project: Quill
+- UUID: 5d09d96b-b556-41df-8d43-fd218c27db8a
+
+## Files
+- `.gitignore`
+- `.editorconfig`
+- `README.md`
+- `.dockerignore`
+- `frontend/index.html`
+- `frontend/.env.example`
+- `frontend/package.json`
+- `frontend/tsconfig.json`
+- `frontend/vite.config.ts`
+- `frontend/src/vite-env.d.ts`
+- `frontend/src/menuItems.tsx`
+- `frontend/src/index.tsx`
+- `frontend/src/App.tsx`
+- `frontend/src/theme.ts`
+- `frontend/src/store/appStore.ts`
+- `frontend/src/services/api.ts`
+- `frontend/src/services/dataSource.ts`
+- `frontend/src/components/MainCard.tsx`
+- `frontend/src/components/Logo.tsx`
+- `frontend/src/layout/Drawer.tsx`
+- `frontend/src/layout/Header.tsx`
+- `frontend/src/layout/DrawerContent.tsx`
+- `frontend/src/layout/MainLayout.tsx`
+- `frontend/src/pages/Dashboard.tsx`
+- `frontend/src/pages/Sample.tsx`
+- `backend/.env.example`
+- `backend/requirements.txt`
+- `backend/main.py`
+- `backend/app/config.py`
+- `backend/app/db.py`
+- `backend/app/__init__.py`
+- `backend/app/services/__init__.py`
+- `backend/app/models/__init__.py`
+- `backend/app/routes/__init__.py`
+- `backend/app/routes/hero.py`
+- `.vibecoder/db_history.jsonl`
+- `.vibecoder/README.md`
+- `.vibecoder/instructions.md`
+- `.vibecoder/summary.md`
+- `.vibecoder/database.enc`
+- `.vibecoder/.dbsecret`
+- `.vibecoder/database.json`
+- `.vibecoder/database.md`
+
+## History
+- Proposals: 0
+- Sessions: 0

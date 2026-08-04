@@ -1,0 +1,9 @@
+{
+  "state": "failed",
+  "error": "Backend deployment failed on the platform. Git authentication failed - the access token has expired or is invalid. Please update the token and try again.",
+  "error_class": "qch_server",
+  "target": "qch",
+  "urls": {},
+  "scope": "backend",
+  "updated_at": 1785843198.144821
+}
