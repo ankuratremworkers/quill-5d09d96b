@@ -1,0 +1,30 @@
+# Node modules & builds
+node_modules/
+dist/
+.next/
+*.local
+.env
+
+# Python Virtualenvs & Cache
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+app.db
+
+# Agent transient state — plan/tasks/memory under .vibecoder/ are tracked (they
+# are part of the project layout), but autofix attempt bookkeeping is throwaway
+# and must not land in the user's repo.
+.vibecoder/autofix/
+
+# IDE & System files
+.DS_Store
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
